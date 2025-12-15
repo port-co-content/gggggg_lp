@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGGGGG イベント特設ページ</title>
+    <meta name="description" content="ゲーム「GGGGGG」のスペシャルイベント開催決定！詳細はこちら。">
+    
+    <meta property="og:title" content="GGGGGG イベント特設ページ">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://あなたのユーザー名.github.io/リポジトリ名/">
+    <meta property="og:image" content="https://placehold.jp/1200x630.png"> <style>
+        /* --- 基本設定 --- */
+        :root {
+            --main-color: #ff4757; /* メインカラー（赤） */
+            --bg-color: #1e272e;   /* 背景色（ダーク） */
+            --text-color: #ffffff; /* 文字色（白） */
+        }
+
+        body {
+            margin: 0;
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* --- レイアウト --- */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- ヒーローセクション（メインビジュアル） --- */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #000000 0%, #444444 100%);
+        }
+        
+        .hero h1 {
+            font-size: 3rem; /* PCでの文字サイズ */
+            margin-bottom: 10px;
+            color: var(--main-color);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        /* --- コンテンツセクション --- */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #555;
+        }
+
+        h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        /* 見出しの下線デザイン */
+        h2::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--main-color);
+            margin: 10px auto 0;
+        }
+
+        /* --- イベント詳細テーブル --- */
+        .event-info {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        dl {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+
+        dt {
+            width: 30%;
+            font-weight: bold;
+            padding: 10px 0;
+            border-bottom: 1px solid #444;
+        }
+
+        dd {
+            width: 70%;
+            margin: 0;
+            padding: 10px 0;
+            border-bottom: 1px solid #444;
+        }
+
+        /* --- ボタン --- */
+        .btn-container {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--main-color);
+            color: #fff;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.2s, opacity 0.2s;
+            box-shadow: 0 4px 15px rgba(255, 71, 87, 0.4);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px); /* ホバー時に少し浮く */
+            opacity: 0.9;
+        }
+
+        /* --- フッター --- */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* --- スマホ用調整 (レスポンシブ) --- */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            dt, dd { width: 100%; border-bottom: none; }
+            dt { padding-bottom: 0; color: var(--main-color); }
+            dd { padding-top: 5px; border-bottom: 1px solid #444; margin-bottom: 10px;}
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>GGGGGG<br>EVENT 2024</h1>
+            <p>最強のプレイヤーを決める、伝説の夜が始まる。</p>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2>ABOUT</h2>
+            <p style="text-align: center;">
+                大人気ゲーム「GGGGGG」の公式オフラインイベント。<br>
+                トッププレイヤーによるエキシビションマッチや、<br>
+                来場者限定のグッズ販売など盛りだくさん！
+            </p>
+        </div>
+    </section>
+
+    <section id="details">
+        <div class="container">
+            <h2>DETAILS</h2>
+            <div class="event-info">
+                <dl>
+                    <dt>開催日時</dt>
+                    <dd>2024年12月25日 (水) 18:00〜</dd>
+
+                    <dt>会場</dt>
+                    <dd>渋谷イベントホール A</dd>
+
+                    <dt>参加費</dt>
+                    <dd>無料（事前登録制）</dd>
+                    
+                    <dt>定員</dt>
+                    <dd>先着 100名様</dd>
+                </dl>
+            </div>
+
+            <div class="btn-container">
+                <a href="#" class="btn">今すぐ申し込む</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 GGGGGG Project / Port-Content</p>
+        </div>
+    </footer>
+
+</body>
+</html>
